@@ -13,9 +13,7 @@ export const Card = ({item}) => {
         <p>tamaño de cargador: {item?.weaponStats?.magazineSize}</p>
         <p>tiempo de equipado: {item?.weaponStats?.equipTimeSeconds}</p>
         <p>tiempo de recarga: {item?.weaponStats?.reloadTimeSeconds}</p>
-        <a href="#" className="btn btn-primary">
-          Go somewhere
-        </a>
+       
       </div>
     </div>
   );
